@@ -18,3 +18,4 @@ A visual collection of handwritten notes, diagrams, and reference sheets organiz
 ## Section 9 — Pods
 ## Section 10 — Pods-Yaml
 ## Section 11 — Demo-Pods-Yaml
+## Section 12 — Replicasetcontroller and replicasets
