@@ -23,3 +23,4 @@ A visual collection of handwritten notes, diagrams, and reference sheets organiz
 ## Section 14 -  Kubernetes Services and NodePort routing
 ## Section 15 -  Kube-all services
 ## Section 16 - Kube-namespace
+## Section 17 - Imperative-declartive_and exam tips
